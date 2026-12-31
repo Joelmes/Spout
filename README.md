@@ -2,8 +2,6 @@
 
 This repository hosts packaged Spout release binaries for macOS.
 
-No Spout source code is stored here. GitHub adds automatic Source code (zip/tar.gz) links to every release; those archives contain only this README.
-
 ## 首次打开 / First Launch
 
 从 GitHub 下载 DMG 后，先将 `Spout.app` 拖入「应用程序」文件夹。首次打开如果提示「无法验证开发者」或「Apple 无法验证此 App 是否包含恶意软件」，任选一种方式打开：
